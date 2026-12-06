@@ -1,0 +1,32 @@
+# Git repository metadata
+.git/
+.gitignore
+.gitattributes
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Unnecessary project directories
+rust/
+docs/
+examples/
+data/
+
+# Local testing files
+test.py
+
+# Build artifacts
+build/
+dist/
